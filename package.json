@@ -1,0 +1,23 @@
+{
+  "name": "learn-express-js",
+  "version": "1.0.0",
+  "description": "Learning Express with PostgreSQL",
+  "main": "index.js",
+  "type": "commonjs",
+  "scripts": {
+    "start": "node dist/server.ts",
+    "dev": "nodemon index.js",
+    "test": "echo \"Error: no test specified\" && exit 1"
+  },
+  "keywords": [],
+  "author": "Subas Shrestha",
+  "license": "ISC",
+  "dependencies": {
+    "dotenv": "^17.2.3",
+    "express": "^5.1.0",
+    "pg": "^8.16.3"
+  },
+  "devDependencies": {
+    "nodemon": "^3.1.0"
+  }
+}
