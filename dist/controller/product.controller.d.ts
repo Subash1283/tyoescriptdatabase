@@ -7,5 +7,6 @@ export declare class ProductController {
     getProduct(request: Request, response: Response): Promise<void>;
     updateProduct(request: Request, response: Response): Promise<void>;
     deleteProduct(request: Request, response: Response): Promise<void>;
+    getById(request: Request, response: Response): Promise<void>;
 }
 //# sourceMappingURL=product.controller.d.ts.map

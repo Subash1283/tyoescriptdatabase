@@ -39,5 +39,13 @@ export class ProductController {
         data: result
       });
   }
+   async getById(request:Request,response:Response):Promise<void>{
+    const result = await this.productService.getProductById(parseInt(request.params.id!));
+       response
+      .status(200)
+      .json({ message: "products fetched" ,
+        data: result
+      });
+  }
 
 }

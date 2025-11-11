@@ -7,12 +7,14 @@ const express_1 = __importDefault(require("express"));
 const product_controller_1 = require("../controller/product.controller");
 const router = express_1.default.Router();
 const productController = new product_controller_1.ProductController();
-// POST /api/products
 router.post("/", (req, res) => {
     productController.insertProduct(req, res);
 });
 router.get("/", (req, res) => {
     productController.getProduct(req, res);
+});
+router.get("/:id", (req, res) => {
+    productController.getById(req, res);
 });
 router.patch("/", (req, res) => {
     productController.updateProduct(req, res);

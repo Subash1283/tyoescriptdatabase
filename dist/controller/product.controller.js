@@ -40,6 +40,14 @@ class ProductController {
             data: result
         });
     }
+    async getById(request, response) {
+        const result = await this.productService.getProductById(parseInt(request.params.id));
+        response
+            .status(200)
+            .json({ message: "products fetched",
+            data: result
+        });
+    }
 }
 exports.ProductController = ProductController;
 //# sourceMappingURL=product.controller.js.map
